@@ -11,7 +11,7 @@
 <body>
     <header>
         <div class="logo">
-            <h2>Apologym</h2>
+            <h2>Gym God</h2>
         </div>
         <nav>
             <a href="#inicio">Inicio</a>
